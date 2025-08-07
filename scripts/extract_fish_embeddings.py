@@ -9,7 +9,7 @@ from collections import OrderedDict
 from tqdm import tqdm
 
 # === Settings ===
-weights_path = "../resnet50_Family_FishNet.pt"
+weights_path = "..models_and_weights/resnet50_Family_FishNet.pt"
 model_name = "resnet50"  # Change if you're using fishnet99, fishnet150, etc.
 
 # === Device ===
