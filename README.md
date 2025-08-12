@@ -12,7 +12,7 @@ The respository is organised as follows:
     Both folders are to be inspected for specific results of different models
   - models_and_weigths contain both saved models and the weights used for ResNet-FishNet
   - normalised_cluster_label_distrubution contains both the division of the clusters by class labels, in the csv files, and the manual annotation of the cluster labels in the txt files 
-  - used_for_paper contains the high resolution images (were possible) which were used for the paper
+  - images_for_paper contains the high resolution images (were possible) which were used for the paper
   
  requirements.txt contain the requirements used for this project, 
   
